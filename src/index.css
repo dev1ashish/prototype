@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 43 33% 94%;
+    --foreground: 0 0% 10%;
+    --card: 43 33% 94%;
+    --card-foreground: 0 0% 10%;
+    --popover: 43 33% 94%;
+    --popover-foreground: 0 0% 10%;
+    --primary: 180 100% 42%;
+    --primary-foreground: 0 0% 10%;
+    --secondary: 43 20% 88%;
+    --secondary-foreground: 0 0% 10%;
+    --muted: 43 20% 88%;
+    --muted-foreground: 0 0% 40%;
+    --accent: 180 100% 42%;
+    --accent-foreground: 0 0% 10%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 10%;
+    --input: 0 0% 10%;
+    --ring: 180 100% 42%;
+    --radius: 0rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+/* Blueprint Grid Background */
+.blueprint-grid {
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Corner Brackets */
+.corner-brackets {
+  position: relative;
+}
+
+.corner-brackets::before,
+.corner-brackets::after,
+.corner-brackets > .corner-brackets-inner::before,
+.corner-brackets > .corner-brackets-inner::after {
+  content: '';
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-color: #1a1a1a;
+  border-style: solid;
+}
+
+.corner-brackets::before {
+  top: -1px;
+  left: -1px;
+  border-width: 1px 0 0 1px;
+}
+
+.corner-brackets::after {
+  top: -1px;
+  right: -1px;
+  border-width: 1px 1px 0 0;
+}
+
+.corner-brackets-inner::before {
+  bottom: -1px;
+  left: -1px;
+  border-width: 0 0 1px 1px;
+}
+
+.corner-brackets-inner::after {
+  bottom: -1px;
+  right: -1px;
+  border-width: 0 1px 1px 0;
+}
+
+/* Crosshair Decoration */
+.crosshair {
+  position: relative;
+  width: 20px;
+  height: 20px;
+}
+
+.crosshair::before,
+.crosshair::after {
+  content: '';
+  position: absolute;
+  background: #1a1a1a;
+}
+
+.crosshair::before {
+  width: 1px;
+  height: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.crosshair::after {
+  width: 100%;
+  height: 1px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Cyan Highlight */
+.cyan-highlight {
+  background: linear-gradient(180deg, transparent 60%, rgba(0, 212, 212, 0.4) 60%);
+  padding: 0 4px;
+}
+
+/* Serif Font for Headlines */
+.font-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Mono Font for Technical Elements */
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Outline Button Style */
+.btn-outline {
+  @apply border border-black px-4 py-2 text-sm font-medium transition-all duration-200;
+}
+
+.btn-outline:hover {
+  @apply bg-black text-white;
+}
+
+/* Selection */
+::selection {
+  background: rgba(0, 212, 212, 0.3);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+}
+
+/* Thin Border Utility */
+.border-thin {
+  border-width: 1px;
+}
+
+/* Isometric Container */
+.isometric-container {
+  transform: rotateX(60deg) rotateZ(-45deg);
+  transform-style: preserve-3d;
+}

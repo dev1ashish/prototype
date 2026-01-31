@@ -1,0 +1,237 @@
+/* Editorial Blueprint Theme */
+
+/* Main container with blueprint grid */
+.app-container {
+  min-height: 100vh;
+  background-color: #F5F0E6;
+  background-image: 
+    linear-gradient(rgba(26, 26, 26, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(26, 26, 26, 0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+  background-position: center top;
+}
+
+/* Section styling */
+.section-container {
+  position: relative;
+  padding: 6rem 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .section-container {
+    padding: 8rem 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-container {
+    padding: 10rem 3rem;
+  }
+}
+
+/* Corner bracket component */
+.corner-box {
+  position: relative;
+  border: 1px solid #1a1a1a;
+  padding: 2rem;
+}
+
+.corner-box::before,
+.corner-box::after {
+  content: '';
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border-color: #1a1a1a;
+  border-style: solid;
+}
+
+.corner-box::before {
+  top: -1px;
+  left: -1px;
+  border-width: 2px 0 0 2px;
+}
+
+.corner-box::after {
+  top: -1px;
+  right: -1px;
+  border-width: 2px 2px 0 0;
+}
+
+.corner-box-bottom::before,
+.corner-box-bottom::after {
+  content: '';
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border-color: #1a1a1a;
+  border-style: solid;
+}
+
+.corner-box-bottom::before {
+  bottom: -1px;
+  left: -1px;
+  border-width: 0 0 2px 2px;
+}
+
+.corner-box-bottom::after {
+  bottom: -1px;
+  right: -1px;
+  border-width: 0 2px 2px 0;
+}
+
+/* Crosshair decoration */
+.crosshair-deco {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+}
+
+.crosshair-deco::before,
+.crosshair-deco::after {
+  content: '';
+  position: absolute;
+  background: #1a1a1a;
+}
+
+.crosshair-deco::before {
+  width: 1px;
+  height: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.crosshair-deco::after {
+  width: 100%;
+  height: 1px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Cyan text highlight */
+.highlight-cyan {
+  background: linear-gradient(180deg, transparent 55%, rgba(0, 212, 212, 0.5) 55%, rgba(0, 212, 212, 0.5) 85%, transparent 85%);
+  padding: 0 2px;
+}
+
+/* Outline button */
+.btn-editorial {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid #1a1a1a;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #1a1a1a;
+  background: transparent;
+  transition: all 0.2s ease;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.btn-editorial:hover {
+  background: #1a1a1a;
+  color: #F5F0E6;
+}
+
+.btn-editorial-filled {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid #1a1a1a;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #F5F0E6;
+  background: #1a1a1a;
+  transition: all 0.2s ease;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.btn-editorial-filled:hover {
+  background: transparent;
+  color: #1a1a1a;
+}
+
+/* Serif headlines */
+.headline-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 500;
+  line-height: 1.1;
+  color: #1a1a1a;
+}
+
+/* Technical label */
+.label-mono {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #1a1a1a;
+}
+
+/* Card with hover effect */
+.card-editorial {
+  border: 1px solid #1a1a1a;
+  padding: 1.5rem;
+  background: #F5F0E6;
+  transition: all 0.3s ease;
+}
+
+.card-editorial:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 4px 4px 0 #1a1a1a;
+}
+
+/* Isometric illustration container */
+.iso-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* Navigation link */
+.nav-link {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #1a1a1a;
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  border-color: #1a1a1a;
+}
+
+/* Section divider line */
+.section-line {
+  width: 100%;
+  height: 1px;
+  background: #1a1a1a;
+  opacity: 0.2;
+}
+
+/* Number badge */
+.number-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid #1a1a1a;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Quote styling */
+.quote-mark {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 4rem;
+  line-height: 1;
+  color: rgba(0, 212, 212, 0.6);
+}

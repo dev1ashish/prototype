@@ -1,0 +1,11 @@
+node_modules
+.env
+.env.local
+.next
+.nuxt
+.vite
+.vitest
+.storybook
+.env.development.local
+.env.test.local
+.env.production.local
